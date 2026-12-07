@@ -1,0 +1,342 @@
+{
+ "platforms": {
+  "mac": {
+   "device": "mps",
+   "torch": "2.15.0",
+   "driver_allocated_bytes_at_end": 3356098560
+  },
+  "kaggle": {
+   "device": "mps",
+   "torch": "2.15.0",
+   "driver_allocated_bytes_at_end": 3356098560
+  }
+ },
+ "same_images": true,
+ "same_window_plan": true,
+ "same_weights": true,
+ "same_code": false,
+ "fits": {},
+ "same_bank_sha256": {
+  "f0": true,
+  "f1": true,
+  "f2": true
+ },
+ "fields": {
+  "field|gauss|R1|f0|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f0|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f0|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f1|0": {
+   "pearson": 0.9999999999999998,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f1|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f1|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f2|0": {
+   "pearson": 0.9999999999999998,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f2|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R1|f2|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f0|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f0|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f0|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f1|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f1|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f1|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f2|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f2|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|gauss|R2|f2|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f0|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f0|1": {
+   "pearson": 0.9999999999999999,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f0|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f1|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f1|1": {
+   "pearson": 0.9999999999999999,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f1|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f2|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f2|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R1|f2|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f0|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f0|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f0|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f1|0": {
+   "pearson": 0.9999999999999999,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f1|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f1|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f2|0": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f2|1": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "field|patchcore|R2|f2|2": {
+   "pearson": 1.0,
+   "spearman": 1.0,
+   "median_rel_diff": 0.0,
+   "p99_rel_diff": 0.0,
+   "max_rel_diff": 0.0
+  }
+ },
+ "fields_min_spearman": 1.0,
+ "fields_max_p99_rel_diff": 0.0,
+ "histograms": {
+  "gauss|R1|f0": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3898
+  },
+  "gauss|R1|f1": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3906
+  },
+  "gauss|R1|f2": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3904
+  },
+  "gauss|R2|f0": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3924
+  },
+  "gauss|R2|f1": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3939
+  },
+  "gauss|R2|f2": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3929
+  },
+  "patchcore|R1|f0": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3123
+  },
+  "patchcore|R1|f1": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3100
+  },
+  "patchcore|R1|f2": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3134
+  },
+  "patchcore|R2|f0": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3634
+  },
+  "patchcore|R2|f1": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3774
+  },
+  "patchcore|R2|f2": {
+   "pixels_in_same_bin_upper_bound": 1.0,
+   "ks_distance": 0.0,
+   "bins_in_use": 3769
+  }
+ }
+}

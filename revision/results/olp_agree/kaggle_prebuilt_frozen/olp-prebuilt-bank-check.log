@@ -1,0 +1,138 @@
+[{"stream_name":"stderr","time":7.997525674,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.99758637,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.997593584,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.997598376,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.6197322,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.619763758,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.619768914,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.619773123,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.450231072,"data":"package verified\n"}
+,{"stream_name":"stdout","time":15.479299847,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":15.479678952,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":15.651242976,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":15.65129509,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":44.472845916,"data":"done: 15 files listed, 15 fetched, 0.072 GB in 29s (2.50 MB/s)\n"}
+,{"stream_name":"stdout","time":44.496006679,"data":"same 15 images as the Mac\n"}
+,{"stream_name":"stdout","time":44.676880316,"data":"done: 15 files listed, 15 fetched, 0.072 GB in 29s (2.50 MB/s)\n"}
+,{"stream_name":"stdout","time":44.67690629,"data":"same 15 images as the Mac\n"}
+,{"stream_name":"stdout","time":58.457508333,"data":"Downloading: \"https://download.pytorch.org/models/wide_resnet50_2-95faca4d.pth\" to /root/.cache/torch/hub/checkpoints/wide_resnet50_2-95faca4d.pth\n"}
+,{"stream_name":"stdout","time":58.660620259,"data":"Downloading: \"https://download.pytorch.org/models/wide_resnet50_2-95faca4d.pth\" to /root/.cache/torch/hub/checkpoints/wide_resnet50_2-95faca4d.pth\n"}
+,{"stream_name":"stderr","time":58.78049207,"data":"\r  0%|          | 0.00/132M [00:00\u003c?, ?B/s]\r  6%|▌         | 7.50M/132M [00:00\u003c00:01, 78.5MB/s]\r 24%|██▍       | 32.0M/132M [00:00\u003c00:00, 183MB/s] \r  0%|          | 0.00/132M [00:00\u003c?, ?B/s]\r  6%|▌         | 7.50M/132M [00:00\u003c00:01, 78.5MB/s]\r 24%|██▍       | 32.0M/132M [00:00\u003c00:00, 183MB/s] \n"}
+,{"stream_name":"stderr","time":59.079139608,"data":"\r  0%|          | 0.00/132M [00:00\u003c?, ?B/s]\r  6%|▌         | 7.50M/132M [00:00\u003c00:01, 78.5MB/s]\r 24%|██▍       | 32.0M/132M [00:00\u003c00:00, 183MB/s] \r 42%|████▏     | 55.0M/132M [00:00\u003c00:00, 210MB/s]\r 59%|█████▉    | 77.8M/132M [00:00\u003c00:00, 221MB/s]\r 77%|███████▋  | 102M/132M [00:00\u003c00:00, 232MB/s] \r 42%|████▏     | 55.0M/132M [00:00\u003c00:00, 210MB/s]\r 59%|█████▉    | 77.8M/132M [00:00\u003c00:00, 221MB/s]\r 77%|███████▋  | 102M/132M [00:00\u003c00:00, 232MB/s] \n"}
+,{"stream_name":"stderr","time":59.203942203,"data":"\r 42%|████▏     | 55.0M/132M [00:00\u003c00:00, 210MB/s]\r 59%|█████▉    | 77.8M/132M [00:00\u003c00:00, 221MB/s]\r 77%|███████▋  | 102M/132M [00:00\u003c00:00, 232MB/s] \r 95%|█████████▌| 126M/132M [00:00\u003c00:00, 238MB/s]\r100%|██████████| 132M/132M [00:00\u003c00:00, 220MB/s]\n"}
+,{"stream_name":"stderr","time":59.379509659,"data":"\r 95%|█████████▌| 126M/132M [00:00\u003c00:00, 238MB/s]\r100%|██████████| 132M/132M [00:00\u003c00:00, 220MB/s]\n"}
+,{"stream_name":"stderr","time":59.379563464,"data":"\n"}
+,{"stream_name":"stderr","time":59.379569996,"data":"\r 95%|█████████▌| 126M/132M [00:00\u003c00:00, 238MB/s]\r100%|██████████| 132M/132M [00:00\u003c00:00, 220MB/s]\n"}
+,{"stream_name":"stdout","time":61.308911965,"data":"21:05:33 Textile_8 1 prebuilt banks loaded ede1c246e4a6\n"}
+,{"stream_name":"stdout","time":61.511675636,"data":"21:05:33 Textile_8 1 prebuilt banks loaded ede1c246e4a6\n"}
+,{"stream_name":"stdout","time":85.718643135,"data":"21:05:58 Textile_8 1 unit done 26s\n"}
+,{"stream_name":"stdout","time":85.922807038,"data":"21:05:58 Textile_8 1 unit done 26s\n"}
+,{"stream_name":"stdout","time":90.287793983,"data":"PREBUILT CHECK DONE {\n"}
+,{"stream_name":"stdout","time":90.287826315,"data":" \"wall_s\": 45.79105186462402,\n"}
+,{"stream_name":"stdout","time":90.287832293,"data":" \"unit_seconds\": 22.820754289627075,\n"}
+,{"stream_name":"stdout","time":90.287836862,"data":" \"accelerator\": {\n"}
+,{"stream_name":"stdout","time":90.28784296,"data":"  \"device\": \"cuda\",\n"}
+,{"stream_name":"stdout","time":90.287851068,"data":"  \"torch\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":90.287854148,"data":"  \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":90.287857817,"data":"  \"cuda\": \"13.0\",\n"}
+,{"stream_name":"stdout","time":90.287860754,"data":"  \"cudnn\": 92700,\n"}
+,{"stream_name":"stdout","time":90.287863661,"data":"  \"max_memory_allocated_bytes\": 1469843968,\n"}
+,{"stream_name":"stdout","time":90.287866658,"data":"  \"max_memory_reserved_bytes\": 1835008000,\n"}
+,{"stream_name":"stdout","time":90.287869509,"data":"  \"total_memory_bytes\": 15636037632\n"}
+,{"stream_name":"stdout","time":90.287872697,"data":" },\n"}
+,{"stream_name":"stdout","time":90.287875423,"data":" \"python\": \"3.13.16\",\n"}
+,{"stream_name":"stdout","time":90.28787822,"data":" \"banks\": {\n"}
+,{"stream_name":"stdout","time":90.287880951,"data":"  \"f0\": {\n"}
+,{"stream_name":"stdout","time":90.287883819,"data":"   \"bank_sha256\": \"d316b987c42f26d034be7aea504fae05dea9fcdf006c1145d78f63deb0eab5ca\",\n"}
+,{"stream_name":"stdout","time":90.287886809,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.287889564,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.287892473,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.287895523,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.287898409,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.287901226,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.287904051,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.287906833,"data":"   \"load_s\": 1.0516431331634521\n"}
+,{"stream_name":"stdout","time":90.287909675,"data":"  },\n"}
+,{"stream_name":"stdout","time":90.287912356,"data":"  \"f1\": {\n"}
+,{"stream_name":"stdout","time":90.287915105,"data":"   \"bank_sha256\": \"f80671dd3571a941d8b27eaf31dc9b03fc7ad4966cff08f540ff27d5d4237c86\",\n"}
+,{"stream_name":"stdout","time":90.287917986,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.287920734,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.287923564,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.287936463,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.287939002,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.28794125,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.287943474,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.287945626,"data":"   \"load_s\": 1.160717248916626\n"}
+,{"stream_name":"stdout","time":90.287947841,"data":"  },\n"}
+,{"stream_name":"stdout","time":90.287949966,"data":"  \"f2\": {\n"}
+,{"stream_name":"stdout","time":90.287952122,"data":"   \"bank_sha256\": \"0dde86caca03e222921924c3a415fec1b53b8363e37a8bbe05f94bf78326cdc4\",\n"}
+,{"stream_name":"stdout","time":90.287954458,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.287956616,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.287958858,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.287961204,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.287963513,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.287965698,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.287967929,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.287970043,"data":"   \"load_s\": 1.1852519512176514\n"}
+,{"stream_name":"stdout","time":90.287972288,"data":"  }\n"}
+,{"stream_name":"stdout","time":90.287974461,"data":" }\n"}
+,{"stream_name":"stdout","time":90.287976593,"data":"}\n"}
+,{"stream_name":"stdout","time":90.316881185,"data":"PREBUILT CHECK DONE {\n"}
+,{"stream_name":"stdout","time":90.316905917,"data":" \"wall_s\": 45.79105186462402,\n"}
+,{"stream_name":"stdout","time":90.316910473,"data":" \"unit_seconds\": 22.820754289627075,\n"}
+,{"stream_name":"stdout","time":90.316913642,"data":" \"accelerator\": {\n"}
+,{"stream_name":"stdout","time":90.316917242,"data":"  \"device\": \"cuda\",\n"}
+,{"stream_name":"stdout","time":90.316921339,"data":"  \"torch\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":90.31692577,"data":"  \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":90.316928789,"data":"  \"cuda\": \"13.0\",\n"}
+,{"stream_name":"stdout","time":90.316932172,"data":"  \"cudnn\": 92700,\n"}
+,{"stream_name":"stdout","time":90.316935269,"data":"  \"max_memory_allocated_bytes\": 1469843968,\n"}
+,{"stream_name":"stdout","time":90.316939254,"data":"  \"max_memory_reserved_bytes\": 1835008000,\n"}
+,{"stream_name":"stdout","time":90.316943205,"data":"  \"total_memory_bytes\": 15636037632\n"}
+,{"stream_name":"stdout","time":90.316946937,"data":" },\n"}
+,{"stream_name":"stdout","time":90.316950107,"data":" \"python\": \"3.13.16\",\n"}
+,{"stream_name":"stdout","time":90.316953652,"data":" \"banks\": {\n"}
+,{"stream_name":"stdout","time":90.31695682,"data":"  \"f0\": {\n"}
+,{"stream_name":"stdout","time":90.316960127,"data":"   \"bank_sha256\": \"d316b987c42f26d034be7aea504fae05dea9fcdf006c1145d78f63deb0eab5ca\",\n"}
+,{"stream_name":"stdout","time":90.316965439,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.316974316,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.316977025,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.316979561,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.31699659,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.3169992,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.317001449,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.317003828,"data":"   \"load_s\": 1.0516431331634521\n"}
+,{"stream_name":"stdout","time":90.317007062,"data":"  },\n"}
+,{"stream_name":"stdout","time":90.317027132,"data":"  \"f1\": {\n"}
+,{"stream_name":"stdout","time":90.317030837,"data":"   \"bank_sha256\": \"f80671dd3571a941d8b27eaf31dc9b03fc7ad4966cff08f540ff27d5d4237c86\",\n"}
+,{"stream_name":"stdout","time":90.317034907,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.317038811,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.317042879,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.317047049,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.317050725,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.317054009,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.317057329,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.317060395,"data":"   \"load_s\": 1.160717248916626\n"}
+,{"stream_name":"stdout","time":90.317063739,"data":"  },\n"}
+,{"stream_name":"stdout","time":90.31706682,"data":"  \"f2\": {\n"}
+,{"stream_name":"stdout","time":90.317069987,"data":"   \"bank_sha256\": \"0dde86caca03e222921924c3a415fec1b53b8363e37a8bbe05f94bf78326cdc4\",\n"}
+,{"stream_name":"stdout","time":90.317075032,"data":"   \"prebuilt\": {\n"}
+,{"stream_name":"stdout","time":90.317081605,"data":"    \"file\": \"Textile_8__1.pt\",\n"}
+,{"stream_name":"stdout","time":90.317083852,"data":"    \"file_sha256\": \"ede1c246e4a6957c7e3468259bfa901193674b666b70716ad227270af321ced0\",\n"}
+,{"stream_name":"stdout","time":90.317086169,"data":"    \"builder_platform\": \"Tinons-MacBook-Air-2.local\",\n"}
+,{"stream_name":"stdout","time":90.317088425,"data":"    \"builder_device\": \"mps\",\n"}
+,{"stream_name":"stdout","time":90.317090892,"data":"    \"builder_torch\": \"2.15.0\"\n"}
+,{"stream_name":"stdout","time":90.317093108,"data":"   },\n"}
+,{"stream_name":"stdout","time":90.317095164,"data":"   \"load_s\": 1.1852519512176514\n"}
+,{"stream_name":"stdout","time":90.317097509,"data":"  }\n"}
+,{"stream_name":"stdout","time":90.317099588,"data":" }\n"}
+,{"stream_name":"stdout","time":90.317101666,"data":"}\n"}
+,{"stream_name":"stderr","time":92.996352042,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":92.996379948,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":93.146997771,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":93.14702288,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":94.421844282,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":94.497148619,"data":"[NbConvertApp] Writing 5476 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":97.096317835,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":97.604684739,"data":"[NbConvertApp] Writing 279909 bytes to __results__.html\n"}
+]

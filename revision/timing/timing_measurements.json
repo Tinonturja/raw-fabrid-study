@@ -1,0 +1,86 @@
+[
+ {
+  "question": "Q1",
+  "dataset": "aitex",
+  "family": "",
+  "timed_unit": "aitex",
+  "bank_build_s_per_unit": 548.4,
+  "median_s_per_image": 5.59,
+  "units": 1,
+  "test_images": 134,
+  "projected_hours": 0.36,
+  "peak_rss_GB": 1.82
+ },
+ {
+  "question": "Q1",
+  "dataset": "rawfabrid",
+  "family": "",
+  "timed_unit": "Rollo1A",
+  "bank_build_s_per_unit": 677.5,
+  "median_s_per_image": 10.08,
+  "units": 7,
+  "test_images": 255,
+  "projected_hours": 2.03,
+  "peak_rss_GB": 1.58
+ },
+ {
+  "question": "Q2",
+  "dataset": "aitex",
+  "family": "",
+  "timed_unit": "aitex",
+  "bank_build_s_per_unit": 149.8,
+  "median_s_per_image": 8.95,
+  "units": 1,
+  "test_images": 134,
+  "projected_hours": 0.37,
+  "peak_rss_GB": 0.85
+ },
+ {
+  "question": "Q4",
+  "dataset": "aitex",
+  "family": "dino",
+  "timed_unit": "aitex",
+  "bank_build_s_per_unit": 525.8,
+  "median_s_per_image": 6.78,
+  "units": 1,
+  "test_images": 134,
+  "projected_hours": 0.4,
+  "peak_rss_GB": 1.1
+ },
+ {
+  "question": "Q4",
+  "dataset": "aitex",
+  "family": "wrn50",
+  "timed_unit": "aitex",
+  "bank_build_s_per_unit": 429.3,
+  "median_s_per_image": 10.33,
+  "units": 1,
+  "test_images": 134,
+  "projected_hours": 0.5,
+  "peak_rss_GB": 1.1
+ },
+ {
+  "question": "Q4",
+  "dataset": "rawfabrid",
+  "family": "dino",
+  "timed_unit": "Rollo1A",
+  "bank_build_s_per_unit": 1189.6,
+  "median_s_per_image": 16.45,
+  "units": 7,
+  "test_images": 255,
+  "projected_hours": 3.48,
+  "peak_rss_GB": 0.81
+ },
+ {
+  "question": "Q4",
+  "dataset": "rawfabrid",
+  "family": "wrn50",
+  "timed_unit": "Rollo1A",
+  "bank_build_s_per_unit": 957.7,
+  "median_s_per_image": 35.07,
+  "units": 7,
+  "test_images": 255,
+  "projected_hours": 4.35,
+  "peak_rss_GB": 0.81
+ }
+]

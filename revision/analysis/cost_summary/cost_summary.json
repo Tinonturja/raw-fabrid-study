@@ -1,0 +1,91 @@
+{
+ "olp_kaggle_t4": {
+  "device": [
+   "Tesla T4"
+  ],
+  "images": 5453,
+  "R1_s_per_image_quartiles": [
+   2.941,
+   3.067,
+   3.13
+  ],
+  "R2_s_per_image_quartiles": [
+   3.221,
+   3.375,
+   3.424
+  ],
+  "R1_total_h": 4.597192707988951,
+  "R2_total_h": 5.043248118427065,
+  "R2_over_R1_total": 1.0970277816857588,
+  "covers": "features + 3 fits x 2 scorers per layout, per image"
+ },
+ "q4_rawfabrid_bank_build_mac": {
+  "wrn50": {
+   "B128x128": {
+    "n": 21,
+    "median_s": 89.98599004745483,
+    "min_s": 84.2490029335022,
+    "max_s": 143.50671124458313
+   },
+   "B256x256": {
+    "n": 21,
+    "median_s": 107.93057990074158,
+    "min_s": 102.00920987129211,
+    "max_s": 225.5082812309265
+   },
+   "B512x512": {
+    "n": 21,
+    "median_s": 179.69577193260193,
+    "min_s": 173.32922792434692,
+    "max_s": 468.71139883995056
+   },
+   "Bfull": {
+    "n": 21,
+    "median_s": 67.18316316604614,
+    "min_s": 65.3409788608551,
+    "max_s": 122.27640414237976
+   }
+  },
+  "dino": {
+   "B128x128": {
+    "n": 21,
+    "median_s": 98.84977722167969,
+    "min_s": 91.96011590957642,
+    "max_s": 151.00677299499512
+   },
+   "B256x256": {
+    "n": 21,
+    "median_s": 111.54019808769226,
+    "min_s": 106.4616219997406,
+    "max_s": 221.153883934021
+   },
+   "B512x512": {
+    "n": 21,
+    "median_s": 215.02224898338318,
+    "min_s": 209.4834382534027,
+    "max_s": 477.04856300354004
+   },
+   "Bfull": {
+    "n": 21,
+    "median_s": 94.42399215698242,
+    "min_s": 92.57318615913391,
+    "max_s": 195.37424898147583
+   }
+  }
+ },
+ "e2_rawfabrid_mac": {
+  "source": "Final Package/repository/study/logs/e2_analysis.log lines 21-24 (RAW-FABRID, Mac M1)",
+  "DINOv2": {
+   "R1_features_s": 3.84,
+   "R2_features_s": 1.29,
+   "R1_scoring_s_per_bank": 0.12,
+   "R2_scoring_s_per_bank": 0.15
+  },
+  "WRN50": {
+   "R1_features_s": 1.19,
+   "R2_features_s": 1.15,
+   "R1_scoring_s_per_bank": 1.25,
+   "R2_scoring_s_per_bank": 1.3
+  }
+ }
+}

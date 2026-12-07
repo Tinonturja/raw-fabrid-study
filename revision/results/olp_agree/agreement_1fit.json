@@ -1,0 +1,155 @@
+{
+ "platforms": {
+  "mac": {
+   "device": "mps",
+   "torch": "2.15.0",
+   "driver_allocated_bytes_at_end": 3356098560
+  },
+  "kaggle": {
+   "device": "cuda",
+   "torch": "2.11.0+cu130",
+   "name": "Tesla T4",
+   "cuda": "13.0",
+   "cudnn": 92700,
+   "max_memory_allocated_bytes": 1377479168,
+   "max_memory_reserved_bytes": 1728053248,
+   "total_memory_bytes": 15636037632
+  }
+ },
+ "same_images": true,
+ "same_window_plan": true,
+ "same_weights": true,
+ "same_code": true,
+ "fits": {
+  "f23017": {
+   "candidates_every64": {
+    "n": 2000,
+    "max_abs_diff": 0.000244140625,
+    "median_abs_diff": 0.0,
+    "max_abs_value": 0.87109375,
+    "rel_l2": 1.955062907654792e-05,
+    "identical_fraction": 0.99540478515625
+   },
+   "gauss_mean_rel_l2": 1.0293420160678579e-07,
+   "coreset": {
+    "k": 10240,
+    "same_first_index": true,
+    "common_prefix": 207,
+    "jaccard": 0.9854580707707222
+   }
+  }
+ },
+ "same_bank_sha256": {
+  "f0": false
+ },
+ "fields": {
+  "field|gauss|R1|f0|0": {
+   "pearson": 0.9999857712251883,
+   "spearman": 0.9999843694009327,
+   "median_rel_diff": 2.2703934115421997e-07,
+   "p99_rel_diff": 0.0006195100346232167,
+   "max_rel_diff": 0.040143862260857234
+  },
+  "field|gauss|R1|f0|1": {
+   "pearson": 0.9999738616118391,
+   "spearman": 0.9999746566053365,
+   "median_rel_diff": 2.1926818039098823e-07,
+   "p99_rel_diff": 0.00062100452290294,
+   "max_rel_diff": 0.03963977201092475
+  },
+  "field|gauss|R1|f0|2": {
+   "pearson": 0.9999849810369722,
+   "spearman": 0.9999766273421595,
+   "median_rel_diff": 2.2225547411066062e-07,
+   "p99_rel_diff": 0.0004863138725839617,
+   "max_rel_diff": 0.02832635224213554
+  },
+  "field|gauss|R2|f0|0": {
+   "pearson": 0.9999999999991374,
+   "spearman": 0.9999999999913978,
+   "median_rel_diff": 2.049303685053619e-07,
+   "p99_rel_diff": 5.937327139744587e-07,
+   "max_rel_diff": 1.215766925883762e-06
+  },
+  "field|gauss|R2|f0|1": {
+   "pearson": 0.9999999999980984,
+   "spearman": 0.9999999999853105,
+   "median_rel_diff": 2.0641866049536364e-07,
+   "p99_rel_diff": 6.751999102746174e-07,
+   "max_rel_diff": 1.8231432102020792e-06
+  },
+  "field|gauss|R2|f0|2": {
+   "pearson": 0.9999999999985105,
+   "spearman": 0.9999999999875145,
+   "median_rel_diff": 2.0909045859624046e-07,
+   "p99_rel_diff": 6.529598817957774e-07,
+   "max_rel_diff": 1.2268569860698276e-06
+  },
+  "field|patchcore|R1|f0|0": {
+   "pearson": 0.9938146104386661,
+   "spearman": 0.9929686864750346,
+   "median_rel_diff": 1.1136304423676169e-06,
+   "p99_rel_diff": 0.020838153234147706,
+   "max_rel_diff": 1.042316928856625
+  },
+  "field|patchcore|R1|f0|1": {
+   "pearson": 0.9933084451504004,
+   "spearman": 0.9941855507714943,
+   "median_rel_diff": 1.4883717591067483e-06,
+   "p99_rel_diff": 0.01939217102648459,
+   "max_rel_diff": 1.1127011875958563
+  },
+  "field|patchcore|R1|f0|2": {
+   "pearson": 0.9958950445610167,
+   "spearman": 0.9949958720379046,
+   "median_rel_diff": 1.2111593024022518e-06,
+   "p99_rel_diff": 0.018871856416530816,
+   "max_rel_diff": 0.8569527208021019
+  },
+  "field|patchcore|R2|f0|0": {
+   "pearson": 0.9946543827028366,
+   "spearman": 0.9940974241262922,
+   "median_rel_diff": 1.0816579840796815e-06,
+   "p99_rel_diff": 0.01928007893352998,
+   "max_rel_diff": 1.016981373376735
+  },
+  "field|patchcore|R2|f0|1": {
+   "pearson": 0.9950358591911951,
+   "spearman": 0.9955642417427691,
+   "median_rel_diff": 1.3116599228145562e-06,
+   "p99_rel_diff": 0.01697076711103999,
+   "max_rel_diff": 1.354606738793911
+  },
+  "field|patchcore|R2|f0|2": {
+   "pearson": 0.9966431173654184,
+   "spearman": 0.9963076268176938,
+   "median_rel_diff": 1.1141196467971376e-06,
+   "p99_rel_diff": 0.016514372492744754,
+   "max_rel_diff": 1.1151138786730674
+  }
+ },
+ "fields_min_spearman": 0.9929686864750346,
+ "fields_max_p99_rel_diff": 0.020838153234147706,
+ "histograms": {
+  "gauss|R1|f0": {
+   "pixels_in_same_bin_upper_bound": 0.9991066209681705,
+   "ks_distance": 0.00012454168659331577,
+   "bins_in_use": 3898
+  },
+  "gauss|R2|f0": {
+   "pixels_in_same_bin_upper_bound": 0.9997686513629842,
+   "ks_distance": 1.7934002869424148e-06,
+   "bins_in_use": 3924
+  },
+  "patchcore|R1|f0": {
+   "pixels_in_same_bin_upper_bound": 0.997536665072533,
+   "ks_distance": 0.0010470136564110777,
+   "bins_in_use": 3123
+  },
+  "patchcore|R2|f0": {
+   "pixels_in_same_bin_upper_bound": 0.9974778149742282,
+   "ks_distance": 0.0008448908018491852,
+   "bins_in_use": 3634
+  }
+ }
+}

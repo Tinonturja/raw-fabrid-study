@@ -1,0 +1,6 @@
+Q1 RAW-FABRID patchcore R2-R1                        -0.0238 [-0.0352, -0.0158] 7/7 neg
+Q1 AITEX patchcore R2-R1                             -0.00046 [-0.0031, +0.0010] fits [-0.0006  -0.00065 -0.00011 -0.00037 -0.00057]
+Q1 RAW-FABRID gauss R2-R1                            -0.0195 [-0.0292, -0.0113] 7/7 neg
+Q1 AITEX gauss R2-R1                                 -0.00080 [-0.0029, -0.0002] fits [-0.00077 -0.00078 -0.00084 -0.0008  -0.00082]
+Q1 TSFabrics patchcore R2-R1                         -0.0084 [-0.0175, +0.0017] 6/7 neg
+Q1 TSFabrics gauss R2-R1                             -0.0102 [-0.0191, -0.0009] 6/7 neg

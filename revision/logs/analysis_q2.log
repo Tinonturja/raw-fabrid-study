@@ -1,0 +1,24 @@
+Q2 AITEX D E_bank,full                               +0.08199 [+0.0141, +0.1277] fits [0.0772  0.09    0.07877]
+Q2 AITEX D E_bank,tile                               -0.10376 [-0.2139, -0.0041] fits [-0.11232 -0.09607 -0.10289]
+Q2 AITEX D E_layout,matched                          +0.05123 [-0.0155, +0.0754] fits [0.04596 0.062   0.04574]
+Q2 AITEX D E_layout,tilebank                         +0.03076 [+0.0025, +0.0962] fits [0.03124 0.02801 0.03303]
+Q2 AITEX W E_bank,full                               -0.00014 [-0.0076, +0.0075] fits [ 0.00201 -0.00132 -0.0011 ]
+Q2 AITEX W E_bank,tile                               -0.00242 [-0.0096, +0.0026] fits [-0.00108 -0.00288 -0.00331]
+Q2 AITEX W E_layout,matched                          +0.00194 [-0.0077, +0.0125] fits [0.00412 0.0008  0.00089]
+Q2 AITEX W E_layout,tilebank                         -0.00208 [-0.0063, +0.0007] fits [-0.00211 -0.00212 -0.00199]
+Q2 TSF cluster D E_bank,full                         +0.0085 [-0.0459, +0.0497] 2/7 neg
+Q2 TSF group-cluster D E_bank,full                   +0.0561 [-0.0234, +0.1814] 2/5 neg
+Q2 TSF cluster D E_bank,tile                         -0.0019 [-0.0623, +0.0941] 4/7 neg
+Q2 TSF group-cluster D E_bank,tile                   -0.0297 [-0.1041, +0.0112] 4/5 neg
+Q2 TSF cluster D E_layout,matched                    -0.1230 [-0.2255, -0.0649] 7/7 neg
+Q2 TSF group-cluster D E_layout,matched              +0.0016 [-0.0296, +0.0461] 3/5 neg
+Q2 TSF cluster D E_layout,tilebank                   +0.1315 [+0.0901, +0.1915] 0/7 neg
+Q2 TSF group-cluster D E_layout,tilebank             +0.0545 [-0.0006, +0.1523] 0/5 neg
+Q2 TSF cluster W E_bank,full                         +0.0001 [-0.0125, +0.0158] 4/7 neg
+Q2 TSF group-cluster W E_bank,full                   +0.0000 [-0.0316, +0.0231] 1/5 neg
+Q2 TSF cluster W E_bank,tile                         +0.0035 [-0.0075, +0.0183] 4/7 neg
+Q2 TSF group-cluster W E_bank,tile                   -0.0008 [-0.0312, +0.0206] 1/5 neg
+Q2 TSF cluster W E_layout,matched                    +0.0111 [+0.0010, +0.0232] 1/7 neg
+Q2 TSF group-cluster W E_layout,matched              +0.0022 [-0.0280, +0.0233] 1/5 neg
+Q2 TSF cluster W E_layout,tilebank                   -0.0110 [-0.0200, -0.0010] 5/7 neg
+Q2 TSF group-cluster W E_layout,tilebank             -0.0022 [-0.0072, +0.0031] 4/5 neg

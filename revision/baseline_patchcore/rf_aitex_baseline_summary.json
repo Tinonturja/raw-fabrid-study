@@ -1,0 +1,165 @@
+{
+ "note": "unregistered comparison; descriptive only",
+ "rawfabrid": {
+  "per_roll": {
+   "Rollo1A": {
+    "A_default": {
+     "pixel_ap": 0.11315313134384025,
+     "image_auroc": 0.8367346938775511
+    },
+    "A_tiled": {
+     "pixel_ap": 0.21296445212909973,
+     "image_auroc": 0.8775510204081632
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.275366332224796,
+     "R2": 0.2621474959407065
+    },
+    "n_images": 28,
+    "n_defect": 21
+   },
+   "Rollo2A": {
+    "A_default": {
+     "pixel_ap": 0.11953200344189086,
+     "image_auroc": 0.8950617283950617
+    },
+    "A_tiled": {
+     "pixel_ap": 0.26488243238802855,
+     "image_auroc": 0.9506172839506173
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.3363951553344644,
+     "R2": 0.3232317389523865
+    },
+    "n_images": 33,
+    "n_defect": 27
+   },
+   "Rollo3A": {
+    "A_default": {
+     "pixel_ap": 0.168693651811273,
+     "image_auroc": 0.9285714285714286
+    },
+    "A_tiled": {
+     "pixel_ap": 0.20796096913302473,
+     "image_auroc": 0.7857142857142857
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.31654968124628197,
+     "R2": 0.29109749886725067
+    },
+    "n_images": 9,
+    "n_defect": 7
+   },
+   "Rollo4A": {
+    "A_default": {
+     "pixel_ap": 0.10992151410594503,
+     "image_auroc": 0.886039886039886
+    },
+    "A_tiled": {
+     "pixel_ap": 0.3064451940962076,
+     "image_auroc": 0.9544159544159544
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.35971063164809725,
+     "R2": 0.34028294915600754
+    },
+    "n_images": 87,
+    "n_defect": 78
+   },
+   "Rollo5A": {
+    "A_default": {
+     "pixel_ap": 0.10200640887663885,
+     "image_auroc": 0.9333333333333333
+    },
+    "A_tiled": {
+     "pixel_ap": 0.34814528064433403,
+     "image_auroc": 1.0
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.41653939184088645,
+     "R2": 0.4000075485446145
+    },
+    "n_images": 17,
+    "n_defect": 15
+   },
+   "Rollo6A": {
+    "A_default": {
+     "pixel_ap": 0.1398561664372221,
+     "image_auroc": 0.8892857142857142
+    },
+    "A_tiled": {
+     "pixel_ap": 0.38003075105822054,
+     "image_auroc": 0.9
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.420058866712234,
+     "R2": 0.39836491469192037
+    },
+    "n_images": 38,
+    "n_defect": 28
+   },
+   "Rollo7A": {
+    "A_default": {
+     "pixel_ap": 0.1202815101151431,
+     "image_auroc": 0.744343891402715
+    },
+    "A_tiled": {
+     "pixel_ap": 0.28940047996462376,
+     "image_auroc": 0.8755656108597285
+    },
+    "q1_patchcore_fit_mean_ap": {
+     "R1": 0.24565771317453908,
+     "R2": 0.1887346206415949
+    },
+    "n_images": 43,
+    "n_defect": 26
+   }
+  },
+  "mean": {
+   "A_default": {
+    "pixel_ap": 0.12477776944742187,
+    "image_auroc": 0.8733386679865272
+   },
+   "A_tiled": {
+    "pixel_ap": 0.2871185084876484,
+    "image_auroc": 0.9062663079069642
+   }
+  },
+  "mean_q1_patchcore_ap": {
+   "R1": 0.3386111103116141,
+   "R2": 0.3148381095420687
+  },
+  "tiled_minus_default_ap": {
+   "mean": 0.16234073904022653,
+   "ci95_roll_bootstrap": [
+    0.11032246516673305,
+    0.21194571308046686
+   ],
+   "rolls_positive": 7,
+   "n": 7
+  }
+ },
+ "aitex": {
+  "A_default": {
+   "pixel_ap": 0.12536319194744727,
+   "image_auroc": 0.8264954588161604
+  },
+  "A_tiled": {
+   "pixel_ap": 0.11021271618515924,
+   "image_auroc": 0.8117757594738491
+  },
+  "q1_patchcore_fit_mean_ap": {
+   "R1": 0.0345132225060138,
+   "R2": 0.034052819526267215
+  },
+  "n_images": 134,
+  "n_defect": 103,
+  "tiled_minus_default_ap": {
+   "estimate": -0.015150475762288035,
+   "ci95_strip_bootstrap": [
+    -0.04227801606380572,
+    0.06671837588640293
+   ]
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "aitex__aitex": {
+  "paper_R1": {
+   "pooled_ap": 0.03521827958606916,
+   "pooled_ap_defect_images_only": 0.03552285516399877,
+   "mean_per_image_ap": 0.09208372699713548,
+   "median_per_image_ap": 0.004516350318164888,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.08665960034999609,
+   "images_holding_half_of_top0.1pct": 2
+  },
+  "paper_R2": {
+   "pooled_ap": 0.03461667098910415,
+   "pooled_ap_defect_images_only": 0.03487768262391495,
+   "mean_per_image_ap": 0.07855400889625794,
+   "median_per_image_ap": 0.004871941539173868,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.08171546729334717,
+   "images_holding_half_of_top0.1pct": 2
+  },
+  "A_default": {
+   "pooled_ap": 0.12536319194744727,
+   "pooled_ap_defect_images_only": 0.12554533382326313,
+   "mean_per_image_ap": 0.02726434199662991,
+   "median_per_image_ap": 0.0006251688745782582,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.054831438303076845,
+   "images_holding_half_of_top0.1pct": 1
+  },
+  "A_tiled": {
+   "pooled_ap": 0.11021271618515922,
+   "pooled_ap_defect_images_only": 0.11435057354751174,
+   "mean_per_image_ap": 0.07793843853265864,
+   "median_per_image_ap": 0.0029887936075812605,
+   "top0.1pct_from_clean_images": 0.010247402592784862,
+   "top0.1pct_precision": 0.2219369795407514,
+   "images_holding_half_of_top0.1pct": 1
+  }
+ },
+ "rawfabrid__Rollo5A": {
+  "paper_R1": {
+   "pooled_ap": 0.4313755767621571,
+   "pooled_ap_defect_images_only": 0.4321982235246226,
+   "mean_per_image_ap": 0.6151606602679823,
+   "median_per_image_ap": 0.6634201211634307,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.7862963791505545,
+   "images_holding_half_of_top0.1pct": 4
+  },
+  "paper_R2": {
+   "pooled_ap": 0.4095096094105738,
+   "pooled_ap_defect_images_only": 0.41054787551896654,
+   "mean_per_image_ap": 0.5832233066456011,
+   "median_per_image_ap": 0.6542180395891312,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.759649235102093,
+   "images_holding_half_of_top0.1pct": 4
+  },
+  "A_default": {
+   "pooled_ap": 0.10200640887663885,
+   "pooled_ap_defect_images_only": 0.10210793177614863,
+   "mean_per_image_ap": 0.15545616451415784,
+   "median_per_image_ap": 0.1237455987866302,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.1601344860710855,
+   "images_holding_half_of_top0.1pct": 1
+  },
+  "A_tiled": {
+   "pooled_ap": 0.34814528064433403,
+   "pooled_ap_defect_images_only": 0.3485916040800145,
+   "mean_per_image_ap": 0.5185262584368667,
+   "median_per_image_ap": 0.5712327111536645,
+   "top0.1pct_from_clean_images": 0.0,
+   "top0.1pct_precision": 0.6778596603652676,
+   "images_holding_half_of_top0.1pct": 3
+  }
+ },
+ "aitex_dominant_images": {
+  "paper_R1": [
+   {
+    "id": "0080_036_01.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.45756297439764393,
+    "precision_in_top": 0.04063991542420049,
+    "defect_px": 233253
+   },
+   {
+    "id": "0010_006_02.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.14276568046495416,
+    "precision_in_top": 0.08092082316009766,
+    "defect_px": 1880
+   },
+   {
+    "id": "0069_023_02.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.08352955403953817,
+    "precision_in_top": 0.0458184295690683,
+    "defect_px": 778
+   }
+  ],
+  "A_default": [
+   {
+    "id": "0080_036_01.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.8154887613684039,
+    "precision_in_top": 0.054131824245964966,
+    "defect_px": 233253
+   },
+   {
+    "id": "0016_006_02.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.13078197552459983,
+    "precision_in_top": 0.05937364071335363,
+    "defect_px": 2111
+   },
+   {
+    "id": "0020_016_03.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.05372926310699632,
+    "precision_in_top": 0.05439385918475384,
+    "defect_px": 662
+   }
+  ],
+  "A_tiled": [
+   {
+    "id": "0080_036_01.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.5396562391108014,
+    "precision_in_top": 0.2268636261810323,
+    "defect_px": 233253
+   },
+   {
+    "id": "0011_006_02.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.050141870702099973,
+    "precision_in_top": 0.25684300099276697,
+    "defect_px": 1889
+   },
+   {
+    "id": "0010_006_02.png",
+    "defect": true,
+    "share_of_top0.1pct": 0.04135939866733987,
+    "precision_in_top": 0.2579092159559835,
+    "defect_px": 1880
+   }
+  ]
+ },
+ "aitex_pooled_ap_without_image": {
+  "paper_R1": {
+   "0080_036_01.png": 0.01850185311771543
+  },
+  "A_default": {
+   "0080_036_01.png": 0.005999346432532705
+  },
+  "A_tiled": {
+   "0080_036_01.png": 0.026691713936870778
+  }
+ }
+}

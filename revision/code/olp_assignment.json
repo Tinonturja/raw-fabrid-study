@@ -1,0 +1,316 @@
+{
+ "assignment": {
+  "Textile_1": "kaggle",
+  "Textile_12": "kaggle",
+  "Textile_13": "kaggle",
+  "Textile_14": "kaggle",
+  "Textile_16": "kaggle",
+  "Textile_18": "kaggle",
+  "Textile_2": "kaggle",
+  "Textile_21": "kaggle",
+  "Textile_23": "kaggle",
+  "Textile_24": "kaggle",
+  "Textile_28": "kaggle",
+  "Textile_29": "kaggle",
+  "Textile_3": "kaggle",
+  "Textile_31": "kaggle",
+  "Textile_38": "kaggle",
+  "Textile_4": "kaggle",
+  "Textile_5": "kaggle",
+  "Textile_6": "kaggle",
+  "Textile_7": "kaggle",
+  "Textile_8": "kaggle",
+  "Textile_9": "kaggle"
+ },
+ "evaluated": {
+  "1": {
+   "assignment": {
+    "Textile_1": "kaggle",
+    "Textile_12": "mac",
+    "Textile_13": "kaggle",
+    "Textile_14": "kaggle",
+    "Textile_16": "kaggle",
+    "Textile_18": "kaggle",
+    "Textile_2": "kaggle",
+    "Textile_21": "kaggle",
+    "Textile_23": "kaggle",
+    "Textile_24": "kaggle",
+    "Textile_28": "kaggle",
+    "Textile_29": "kaggle",
+    "Textile_3": "kaggle",
+    "Textile_31": "kaggle",
+    "Textile_38": "kaggle",
+    "Textile_4": "kaggle",
+    "Textile_5": "kaggle",
+    "Textile_6": "kaggle",
+    "Textile_7": "kaggle",
+    "Textile_8": "kaggle",
+    "Textile_9": "kaggle"
+   },
+   "fabric_h": {
+    "Textile_1": {
+     "kaggle_scoring": 0.5009198782865022,
+     "mac_banks": 0.40046,
+     "mac_full": 3.9901266666666664
+    },
+    "Textile_12": {
+     "kaggle_scoring": 0.1536196049065754,
+     "mac_banks": 0.11864833333333334,
+     "mac_full": 1.2088983333333332
+    },
+    "Textile_13": {
+     "kaggle_scoring": 0.1284649835972044,
+     "mac_banks": 0.1182375,
+     "mac_full": 1.0082375
+    },
+    "Textile_14": {
+     "kaggle_scoring": 0.22437366519279228,
+     "mac_banks": 0.1836275,
+     "mac_full": 1.7707941666666667
+    },
+    "Textile_16": {
+     "kaggle_scoring": 0.336120441686873,
+     "mac_banks": 0.25382666666666664,
+     "mac_full": 2.6642433333333333
+    },
+    "Textile_18": {
+     "kaggle_scoring": 0.45433724623211147,
+     "mac_banks": 0.3926058333333333,
+     "mac_full": 3.611439166666666
+    },
+    "Textile_2": {
+     "kaggle_scoring": 0.25511820234869015,
+     "mac_banks": 0.18560916666666666,
+     "mac_full": 2.0175258333333335
+    },
+    "Textile_21": {
+     "kaggle_scoring": 0.2681097988874626,
+     "mac_banks": 0.24732583333333336,
+     "mac_full": 2.1163258333333332
+    },
+    "Textile_23": {
+     "kaggle_scoring": 0.24761344078353065,
+     "mac_banks": 0.2475433333333333,
+     "mac_full": 1.9533766666666668
+    },
+    "Textile_24": {
+     "kaggle_scoring": 0.19269747539580662,
+     "mac_banks": 0.1821775,
+     "mac_full": 1.5171775
+    },
+    "Textile_28": {
+     "kaggle_scoring": 0.1284649835972044,
+     "mac_banks": 0.11833416666666666,
+     "mac_full": 1.0083341666666668
+    },
+    "Textile_29": {
+     "kaggle_scoring": 0.1284649835972044,
+     "mac_banks": 0.11845499999999999,
+     "mac_full": 1.008455
+    },
+    "Textile_3": {
+     "kaggle_scoring": 0.23369019160367044,
+     "mac_banks": 0.18261249999999998,
+     "mac_full": 1.8439458333333334
+    },
+    "Textile_31": {
+     "kaggle_scoring": 0.19269747539580662,
+     "mac_banks": 0.18096916666666668,
+     "mac_full": 1.5159691666666666
+    },
+    "Textile_38": {
+     "kaggle_scoring": 0.2569299671944088,
+     "mac_banks": 0.24822,
+     "mac_full": 2.0282199999999997
+    },
+    "Textile_4": {
+     "kaggle_scoring": 0.25604985498977795,
+     "mac_banks": 0.18498083333333334,
+     "mac_full": 2.024314166666666
+    },
+    "Textile_5": {
+     "kaggle_scoring": 0.24487002329672422,
+     "mac_banks": 0.18488416666666665,
+     "mac_full": 1.9352174999999998
+    },
+    "Textile_6": {
+     "kaggle_scoring": 0.6395815004992156,
+     "mac_banks": 0.617945,
+     "mac_full": 5.112445
+    },
+    "Textile_7": {
+     "kaggle_scoring": 0.5586308015974897,
+     "mac_banks": 0.47256833333333337,
+     "mac_full": 4.4553183333333335
+    },
+    "Textile_8": {
+     "kaggle_scoring": 0.17038935244615602,
+     "mac_banks": 0.11978416666666665,
+     "mac_full": 1.3435341666666667
+    },
+    "Textile_9": {
+     "kaggle_scoring": 0.15082464698331194,
+     "mac_banks": 0.11879333333333332,
+     "mac_full": 1.1867933333333334
+    }
+   },
+   "feasible": true,
+   "loads_h": {
+    "kaggle": 5.568348913611945,
+    "mac": 5.967858333333333
+   },
+   "mac_alone_h": 45.32069166666667,
+   "mac_bank_h_for_kaggle_fabrics": 4.75896
+  },
+  "3": {
+   "assignment": {
+    "Textile_1": "kaggle",
+    "Textile_12": "kaggle",
+    "Textile_13": "kaggle",
+    "Textile_14": "kaggle",
+    "Textile_16": "kaggle",
+    "Textile_18": "kaggle",
+    "Textile_2": "kaggle",
+    "Textile_21": "kaggle",
+    "Textile_23": "kaggle",
+    "Textile_24": "kaggle",
+    "Textile_28": "kaggle",
+    "Textile_29": "kaggle",
+    "Textile_3": "kaggle",
+    "Textile_31": "kaggle",
+    "Textile_38": "kaggle",
+    "Textile_4": "kaggle",
+    "Textile_5": "kaggle",
+    "Textile_6": "kaggle",
+    "Textile_7": "kaggle",
+    "Textile_8": "kaggle",
+    "Textile_9": "kaggle"
+   },
+   "fabric_h": {
+    "Textile_1": {
+     "kaggle_scoring": 0.92979765606428,
+     "mac_banks": 1.0534074122807018,
+     "mac_full": 7.640271489950604
+    },
+    "Textile_12": {
+     "kaggle_scoring": 0.2838779382399087,
+     "mac_banks": 0.30682219298245617,
+     "mac_full": 2.307378018225174
+    },
+    "Textile_13": {
+     "kaggle_scoring": 0.23479831693053774,
+     "mac_banks": 0.3055896929824562,
+     "mac_full": 1.9386964890989606
+    },
+    "Textile_14": {
+     "kaggle_scoring": 0.4140014429705701,
+     "mac_banks": 0.4771982894736842,
+     "mac_full": 3.3895720758814503
+    },
+    "Textile_16": {
+     "kaggle_scoring": 0.6241065527979841,
+     "mac_banks": 0.6630652192982456,
+     "mac_full": 5.086062792113779
+    },
+    "Textile_18": {
+     "kaggle_scoring": 0.8389094684543337,
+     "mac_banks": 1.0308599122807016,
+     "mac_full": 6.937262824902059
+    },
+    "Textile_2": {
+     "kaggle_scoring": 0.4739876467931346,
+     "mac_banks": 0.48309495614035086,
+     "mac_full": 3.8445731114801562
+    },
+    "Textile_21": {
+     "kaggle_scoring": 0.4914097988874626,
+     "mac_banks": 0.6436593859649123,
+     "mac_full": 4.073183657809572
+    },
+    "Textile_23": {
+     "kaggle_scoring": 0.4514189963390862,
+     "mac_banks": 0.6443843859649122,
+     "mac_full": 3.7745057451882125
+    },
+    "Textile_24": {
+     "kaggle_scoring": 0.3521974753958066,
+     "mac_banks": 0.47284828947368424,
+     "mac_full": 2.922508483648441
+    },
+    "Textile_28": {
+     "kaggle_scoring": 0.23479831693053774,
+     "mac_banks": 0.30587969298245615,
+     "mac_full": 1.9389864890989605
+    },
+    "Textile_29": {
+     "kaggle_scoring": 0.23479831693053774,
+     "mac_banks": 0.30624219298245614,
+     "mac_full": 1.9393489890989606
+    },
+    "Textile_3": {
+     "kaggle_scoring": 0.4321790804925593,
+     "mac_banks": 0.4741291228070175,
+     "mac_full": 3.5225951422244925
+    },
+    "Textile_31": {
+     "kaggle_scoring": 0.3521974753958066,
+     "mac_banks": 0.4692232894736842,
+     "mac_full": 2.918883483648441
+    },
+    "Textile_38": {
+     "kaggle_scoring": 0.4695966338610755,
+     "mac_banks": 0.6464627192982455,
+     "mac_full": 3.912676311531255
+    },
+    "Textile_4": {
+     "kaggle_scoring": 0.4758054105453335,
+     "mac_banks": 0.4812341228070175,
+     "mac_full": 3.8563215014477934
+    },
+    "Textile_5": {
+     "kaggle_scoring": 0.4539922455189464,
+     "mac_banks": 0.48094412280701754,
+     "mac_full": 3.692720821836143
+    },
+    "Textile_6": {
+     "kaggle_scoring": 1.1765648338325487,
+     "mac_banks": 1.634063201754386,
+     "mac_full": 9.881252522142733
+    },
+    "Textile_7": {
+     "kaggle_scoring": 1.0344724682641564,
+     "mac_banks": 1.245436842105263,
+     "mac_full": 8.553589754726621
+    },
+    "Textile_8": {
+     "kaggle_scoring": 0.3165976857794894,
+     "mac_banks": 0.3102296929824561,
+     "mac_full": 2.55575153764265
+    },
+    "Textile_9": {
+     "kaggle_scoring": 0.27842464698331193,
+     "mac_banks": 0.30725719298245613,
+     "mac_full": 2.2669853483222617
+    }
+   },
+   "feasible": true,
+   "loads_h": {
+    "kaggle": 10.55393240740741,
+    "mac": 12.742031929824561
+   },
+   "mac_alone_h": 86.95312659001873,
+   "mac_bank_h_for_kaggle_fabrics": 12.742031929824561
+  }
+ },
+ "fits": 3,
+ "loads_h": {
+  "kaggle": 10.55393240740741,
+  "mac": 12.742031929824561
+ },
+ "rule": "Protocol section 10.7 (revised): choose the OLP fit count and assign every eligible fabric to the Mac or Kaggle.\n\nUsage (Mac, before the freeze): python code/olp_assign.py  -> code/olp_assignment.json (frozen with the code)\nInputs are the training-only timings of 1 December 2026 (timing/TIMING_REPORT.md), fixed here:\n  Kaggle T4:  per bank 679 s (1 fit) / 682 s (3 fits, per bank); per pair 3.14 s (1 fit) / 6.33 s (3 fits);\n              per extra source-image load 0.2 s (assumed, not measured); fetch 28 GB at 24 MB/s, apportioned by pairs.\n  Mac (conservative = the slower of two measurements: bank x 210/114, pair x 26.7/10.3):\n              per bank 210 s (1 fit) / 180 s (3 fits); per pair 26.7 s (1 fit) / 49.0 s (3 fits); load 0.087 s.\nCapacities: Kaggle 45 GPU hours (two weekly quotas of 30 h minus 15 h reserved for TSFabrics parts B and C and reruns);\nMac 48 hours after the revision stages; no fabric longer than 11 h on Kaggle (12 h session limit).\nBanks (revised 1 Dec 2026 evening, after the three-fit agreement check): every bank is built on the Mac\n(olp_core.BANK_PLATFORM); a Kaggle fabric costs the Mac its bank builds and Kaggle its scoring, fetching and a bank-file\ntransfer of 30 s per fold (assumed, not measured; about 138 MB per fold).\nRule: 3 fits if a feasible assignment exists with 3 fits; otherwise 1 fit if feasible; otherwise OLP is not run.",
+ "seeds": [
+  23017,
+  23027,
+  23037
+ ]
+}

@@ -1,0 +1,36 @@
+Q4 rawfabrid wrn50 fixed-bank layout: R2_128x128|B128x128 - R1|B128x128 -0.0499 [-0.0701, -0.0313] 7/7 neg
+Q4 rawfabrid wrn50 fixed-bank window size: R2_128x128|B256 - R2_256|B256 -0.0295 [-0.0390, -0.0212] 7/7 neg
+Q4 rawfabrid wrn50 matched pipelines: R2_128x128|B128x128 - R1|Bfull -0.0190 [-0.0640, +0.0193] 4/7 neg
+Q4 rawfabrid wrn50 fixed-bank layout: R2_256x256|B256x256 - R1|B256x256 -0.0245 [-0.0351, -0.0161] 7/7 neg
+Q4 rawfabrid wrn50 fixed-bank window size: R2_256x256|B256 - R2_256|B256 +0.0000 [+0.0000, +0.0000] 0/7 neg
+Q4 rawfabrid wrn50 matched pipelines: R2_256x256|B256x256 - R1|Bfull +0.0169 [-0.0270, +0.0573] 2/7 neg
+Q4 rawfabrid wrn50 fixed-bank layout: R2_512x512|B512x512 - R1|B512x512 -0.0104 [-0.0150, -0.0073] 7/7 neg
+Q4 rawfabrid wrn50 fixed-bank window size: R2_512x512|B256 - R2_256|B256 +0.0138 [+0.0090, +0.0213] 0/7 neg
+Q4 rawfabrid wrn50 matched pipelines: R2_512x512|B512x512 - R1|Bfull +0.0305 [-0.0055, +0.0647] 2/7 neg
+Q4 rawfabrid dino fixed-bank layout: R2_128x128|B128x128 - R1|B128x128 +0.2788 [+0.2099, +0.3470] 0/7 neg
+Q4 rawfabrid dino fixed-bank window size: R2_128x128|B256 - R2_256|B256 -0.0697 [-0.1504, -0.0207] 7/7 neg
+Q4 rawfabrid dino matched pipelines: R2_128x128|B128x128 - R1|Bfull -0.0000 [-0.0796, +0.0784] 3/7 neg
+Q4 rawfabrid dino fixed-bank layout: R2_256x256|B256x256 - R1|B256x256 +0.2069 [+0.1257, +0.2976] 0/7 neg
+Q4 rawfabrid dino fixed-bank window size: R2_256x256|B256 - R2_256|B256 +0.0000 [+0.0000, +0.0000] 0/7 neg
+Q4 rawfabrid dino matched pipelines: R2_256x256|B256x256 - R1|Bfull +0.0357 [-0.0406, +0.1332] 3/7 neg
+Q4 rawfabrid dino fixed-bank layout: R2_512x512|B512x512 - R1|B512x512 +0.0922 [+0.0213, +0.1700] 1/7 neg
+Q4 rawfabrid dino fixed-bank window size: R2_512x512|B256 - R2_256|B256 -0.0831 [-0.1212, -0.0449] 7/7 neg
+Q4 rawfabrid dino matched pipelines: R2_512x512|B512x512 - R1|Bfull -0.0159 [-0.0955, +0.0641] 4/7 neg
+Q4 aitex wrn50 fixed-bank layout: R2_256x128|B256x128 - R1|B256x128 -0.00302 [-0.0163, -0.0013] fits [-0.0042  -0.00131 -0.00356]
+Q4 aitex wrn50 fixed-bank window size: R2_256x128|B256 - R2_256|B256 -0.00168 [-0.0159, -0.0005] fits [-0.00136 -0.00177 -0.0019 ]
+Q4 aitex wrn50 matched pipelines: R2_256x128|B256x128 - R1|Bfull +0.01548 [-0.0026, +0.0695] fits [0.02537 0.00232 0.01874]
+Q4 aitex wrn50 fixed-bank layout: R2_256x256|B256x256 - R1|B256x256 -0.00042 [-0.0027, +0.0013] fits [-0.00013 -0.00076 -0.00036]
+Q4 aitex wrn50 fixed-bank window size: R2_256x256|B256 - R2_256|B256 +0.00000 [+0.0000, +0.0000] fits [0. 0. 0.]
+Q4 aitex wrn50 matched pipelines: R2_256x256|B256x256 - R1|Bfull +0.01565 [+0.0039, +0.0665] fits [0.02444 0.00518 0.01734]
+Q4 aitex wrn50 fixed-bank layout: R2_256x512|B256x512 - R1|B256x512 -0.00064 [-0.0030, +0.0012] fits [-0.00093 -0.00046 -0.00051]
+Q4 aitex wrn50 fixed-bank window size: R2_256x512|B256 - R2_256|B256 -0.00006 [-0.0005, +0.0014] fits [-0.00014  0.00013 -0.00018]
+Q4 aitex wrn50 matched pipelines: R2_256x512|B256x512 - R1|Bfull +0.01424 [+0.0026, +0.0675] fits [0.02464 0.00275 0.01532]
+Q4 aitex dino fixed-bank layout: R2_256x128|B256x128 - R1|B256x128 +0.06119 [+0.0021, +0.1693] fits [0.05154 0.06609 0.06595]
+Q4 aitex dino fixed-bank window size: R2_256x128|B256 - R2_256|B256 -0.00768 [-0.0464, +0.0174] fits [-0.00937 -0.00707 -0.0066 ]
+Q4 aitex dino matched pipelines: R2_256x128|B256x128 - R1|Bfull +0.01629 [-0.0281, +0.1186] fits [0.00474 0.02725 0.01688]
+Q4 aitex dino fixed-bank layout: R2_256x256|B256x256 - R1|B256x256 -0.02574 [-0.0589, +0.0762] fits [-0.03103 -0.03124 -0.01495]
+Q4 aitex dino fixed-bank window size: R2_256x256|B256 - R2_256|B256 +0.00000 [+0.0000, +0.0000] fits [0. 0. 0.]
+Q4 aitex dino matched pipelines: R2_256x256|B256x256 - R1|Bfull -0.00095 [-0.0255, +0.0814] fits [-0.00209 -0.00841  0.00765]
+Q4 aitex dino fixed-bank layout: R2_256x512|B256x512 - R1|B256x512 -0.04009 [-0.0726, +0.0375] fits [-0.05404 -0.0364  -0.02982]
+Q4 aitex dino fixed-bank window size: R2_256x512|B256 - R2_256|B256 -0.02416 [-0.0670, +0.0012] fits [-0.0247  -0.02215 -0.02561]
+Q4 aitex dino matched pipelines: R2_256x512|B256x512 - R1|Bfull -0.03547 [-0.0535, +0.0073] fits [-0.03794 -0.03828 -0.03019]
