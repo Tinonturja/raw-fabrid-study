@@ -1,7 +1,7 @@
 # Revision analyses (December 2026)
 
 This folder holds the code, registered protocol and results of the revision analyses reported in
-"Check the cut before comparing detectors: crop coverage, tiling and memory-bank fitting in whole-roll fabric inspection".
+"Hidden evaluation choices in high-resolution anomaly localization".
 It extends the Protocol 5 study in [`../study`](../study), whose code it imports.
 
 ## What is here

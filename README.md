@@ -1,4 +1,4 @@
-# Hidden evaluation choices in high-resolution anomaly localization: crop coverage, tiling and memory banks
+# Hidden evaluation choices in high-resolution anomaly localization
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24459807.svg)](https://doi.org/10.5281/zenodo.24459807)
 
